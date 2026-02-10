@@ -1,0 +1,26 @@
+# Core Data Analysis
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# PDF Processing
+reportlab==4.0.7
+pypdf==3.17.4
+pdfplumber==0.10.3
+
+# Excel/CSV Processing
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Jupyter
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# Optional - for OCR if needed
+# pytesseract==0.3.10
+# pdf2image==1.16.3
